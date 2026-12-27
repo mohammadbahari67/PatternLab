@@ -1,0 +1,15 @@
+[package]
+name = "patternlab"
+version = "0.2.0"
+edition = "2021"
+description = "A lightweight command-line tool for generating geometric SVG patterns."
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/mohammadbahari67/PatternLab"
+keywords = ["svg", "generative-art", "patterns", "graphics", "cli"]
+categories = ["command-line-utilities", "graphics"]
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
